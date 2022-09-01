@@ -1,4 +1,4 @@
-import numpy as np
+`import numpy as np
 from duckietown_msgs.msg import Twist2DStamped
 import rospy #importar ros para python
 from std_msgs.msg import String, Int32 # importar mensajes de ROS tipo String y tipo Int32
@@ -43,4 +43,4 @@ def main():
 
 
 if __name__ =='__main__':
-	main()
+	main()`
