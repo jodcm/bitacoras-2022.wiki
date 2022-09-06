@@ -1,0 +1,2 @@
+En la primera parte de la capacitación se introdujo el concepto de imagen para luego mostrar con que y como se puede trabajar con ellas. Si bien fue mucha información junta se logró entender gran parte, espero lo suficiente, de la exposición.
+Luego se completó, con mucha ayuda y totalmente guiado, el desafío para poder publicar  [Código ](https://github.com/jodcm/desafios_2022/blob/main/src/template_cv.py)
