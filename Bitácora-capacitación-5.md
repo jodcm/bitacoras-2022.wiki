@@ -6,4 +6,4 @@ Con bastantes complicaciones se pudo terminar el desafío de la semana pasada y 
 
 ### Algunas complicaciones.
 
-Además de que no entendíamos del todo lo que estábamos haciendo, la conexión por Wi-fi con el Duckiebot iba muy lenta y esto impedía poder usar la cámara del Duckiebot, se tuvo que apagar el Duckiebot y empezar "de nuevo" lo que nos quitó un poco de tiempo.
+Además de que no entendíamos del todo lo que estábamos haciendo, la conexión por Wi-fi con el Duckiebot iba muy lenta y esto impedía poder usar su cámara, por lo que fue necesario apagarlo y empezar "de nuevo" perdiendo un poco de tiempo.
