@@ -1,0 +1,1 @@
+Esta capacitación fue la más productiva hasta el momento. Esto debido a que se logró terminar, lamentablemente no muy prolijamente, los desafíos que estaban pendientes de las capacitaciones anteriores 
