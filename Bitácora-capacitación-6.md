@@ -1,1 +1,4 @@
-Esta capacitación fue la más productiva hasta el momento. Esto debido a que se logró terminar, lamentablemente no muy prolijamente, los desafíos que estaban pendientes de las capacitaciones anteriores 
+Esta capacitación fue la más productiva hasta el momento. Esto debido a que se logró terminar, lamentablemente no muy prolijamente, los desafíos que estaban pendientes de las capacitaciones anteriores y avanzar con el desafío de esta capacitación.
+En esta oportunidad no se presentaron mayores complicaciones dado que hicimos lo mismo que en la capacitación pasada, está vez para evitar un problema en vez de solucionarlo.
+
+No se pudo terminar el desafío de esta capacitación pero se dejó avanzado y tenemos la intuición de como podríamos terminarlo. Sin embargo, no siento que tengamos un buen manejo de ROS y quizá eso pueda ser un problema para el desarrollo de proyectos que parte en no mucho tiempo más 
