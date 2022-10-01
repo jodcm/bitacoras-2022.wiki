@@ -4,4 +4,4 @@ En esta oportunidad no se presentaron mayores complicaciones, puesto que aprovec
 
 No se logró finalizar el desafío de esta actividad, pero se avanzó y tenemos bastante claro cómo podríamos terminarlo. Sin embargo, no siento que tengamos un buen manejo de ROS y quizá eso se convierta en un problema para el desarrollo de proyectos. 
 
-Cabe mencionar que, a diferencia de las capacitaciones anteriores, en esta oportunidad la parte "introductoria" estaba más enfocada en las aplicaciones de lo que se debía hacer, más que en el cómo se debe hacer, lo que produjo cierta incertidumbre en si abordamos de forma adecuada el desafío en su primera instancia.
+Cabe mencionar que, a diferencia de las capacitaciones anteriores, en esta oportunidad la parte "introductoria" estaba más enfocada en las aplicaciones de lo que se debía hacer, que en el cómo se debe hacer, lo que produjo cierta incertidumbre en si abordamos de forma adecuada el desafío en su primera instancia.
