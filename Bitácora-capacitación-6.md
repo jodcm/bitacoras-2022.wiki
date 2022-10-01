@@ -1,6 +1,7 @@
-Esta capacitación fue la más productiva hasta el momento. Debido a que se logró terminar, no muy prolijamente, los desafíos que estaban pendientes de las capacitaciones anteriores y avanzar con el desafío de esta capacitación.
-En esta oportunidad no se presentaron mayores complicaciones dado que aprovechamos la experiencia de la capacitación pasada, logrando evitar problemas en vez de tener que solucionarlos.
+Esta capacitación fue la más productiva hasta el momento. Dado que se pudo avanzar en el desafío de la capacitación actual y se lograron terminar los desafíos pendientes, aunque no se desarrollaron de forma tan prolija, fue suficiente para continuar y después se podrán afinar detalles.
 
-No se pudo terminar el desafío de esta capacitación pero se dejó avanzado y tenemos la intuición de como podríamos terminarlo. Sin embargo, no siento que tengamos un buen manejo de ROS y quizá eso pueda ser un problema para el desarrollo de proyectos que parte en no mucho tiempo más.
+En esta oportunidad no se presentaron mayores complicaciones, puesto que aprovechamos la experiencia de la capacitación pasada, logrando evitar problemas en vez de tener que solucionarlos. 
 
-Cabe mencionar que, a diferencia de las capacitaciones anteriores en esta oportunidad la parte "introductoria" estaba más enfocada en las aplicaciones de lo que se debía hacer más que en el como se debe hacer, lo que produjo una cierta incertidumbre acerca de si partimos de forma adecuada el desafío.
+No se logró finalizar el desafío de esta actividad, pero se avanzó y tenemos bastante claro cómo podríamos terminarlo. Sin embargo, no siento que tengamos un buen manejo de ROS y quizá eso se convierta en un problema para el desarrollo de proyectos. 
+
+Cabe mencionar que, a diferencia de las capacitaciones anteriores, en esta oportunidad la parte "introductoria" estaba más enfocada en las aplicaciones de lo que se debía hacer, más que en el cómo se debe hacer, lo que produjo cierta incertidumbre en si abordamos de forma adecuada el desafío en su primera instancia.
