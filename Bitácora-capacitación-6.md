@@ -2,3 +2,5 @@ Esta capacitación fue la más productiva hasta el momento. Esto debido a que se
 En esta oportunidad no se presentaron mayores complicaciones dado que aprovechamos la experiencia de la capacitación pasada, logrando evitar problemas en vez de tener que solucionarlos.
 
 No se pudo terminar el desafío de esta capacitación pero se dejó avanzado y tenemos la intuición de como podríamos terminarlo. Sin embargo, no siento que tengamos un buen manejo de ROS y quizá eso pueda ser un problema para el desarrollo de proyectos que parte en no mucho tiempo más.
+
+Cabe mencionar que, a diferencia de las capacitaciones anteriores en esta oportunidad la parte "introductoria" estaba más enfocada en las aplicaciones de lo que se debía hacer más que en el como se debe hacer, lo que produjo una cierta incertidumbre acerca de si partimos de forma adecuada el desafío.
