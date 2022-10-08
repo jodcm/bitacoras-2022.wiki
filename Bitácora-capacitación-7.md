@@ -1,4 +1,4 @@
 ### Sobre el desafío 
-No alcanzamos a completar el desafío de la semana pero fue de ayuda para entender un poco de lo que se nos explicó. 
+No alcanzamos a completar el desafío de la semana pero fue de ayuda para entender un poco de lo que se nos explicó sobre machine learnig. 
 ### Comentarios generales 
 La capacitación fue mucha información en poco tiempo y fue difícil retener los conceptos. Al trabajar en el desafío tuve la sensación de que realizarlos se reduce a buscar cuando hicimos algo parecido e intentar copiar y pegar códigos que podrían servir sin entender muy bien lo que estamos haciendo, lo que me genera la duda de si como equipo estamos al nivel que se espera y si realmente podremos tener un "buen desempeño" en el desarrollo del proyecto. 
