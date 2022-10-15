@@ -1,0 +1,5 @@
+### Comentarios generales
+La presentación de proyectos fue de bastante utilidad ya que aclaró algunas dudas que surgieron en mi grupo al momento de revisar la información sobre los proyectos de años anteriores. Además, está capacitación fue bastante productiva porque se logró terminar el desafío de la semana pasada y si bien tenemos algunos errores que corregir el desafío de la semana ante pasada quedó bastante avanzado.
+
+### Algunos problemas
+Hace algunas semanas al Duckiebot se le salió un tornillo, no supimos de dónde y solo lo guardamos, en esta oportunidad también se salió un tornillo pero al revisar nos dimos cuenta de que los cuatro tornillos que sujetan la Duckieshield estaban muy sueltos y terminaron por salirse, por lo que tuvimos que desarmar parte del Duckiebot para poder volver a fijar la placa donde corresponde lo que nos tomo bastante tiempo que pudimos utilizar para finalizar con los desafíos pendientes.
